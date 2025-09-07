@@ -1,0 +1,19 @@
+:root{--bg:#fff;--fg:#000;--muted:#444}
+html,body{height:100%}
+body{margin:0;background:var(--bg);color:var(--fg);font-family:system-ui,Segoe UI,Roboto,"Helvetica Neue",Arial}
+#overlay{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:var(--bg);z-index:40}
+.msg{position:absolute;font-size:24px;opacity:0;transition:opacity .6s ease}
+#preview{width:100%;max-width:900px;min-height:220px;border-radius:6px;padding:18px;background:transparent;outline:none;font-size:48px;display:flex;align-items:center;justify-content:center;text-align:center}
+.msg a{color:var(--fg);text-decoration:none}
+#app{min-height:100vh;display:flex;flex-direction:column;align-items:center;padding:36px;box-sizing:border-box}
+header{text-align:center;margin-bottom:18px}
+header h1{margin:0;font-size:28px}
+header p{margin:4px 0 0;color:var(--muted)}
+.controls{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-bottom:18px}
+.controls label{display:flex;flex-direction:column;font-size:13px;color:var(--muted)}
+.controls input[type="text"],.controls select{padding:8px;border:0;background:transparent;border-bottom:1px solid #eee;outline:none}
+.file-upload{position:relative;display:inline-block}
+.file-upload input[type=file]{position:absolute;inset:0;width:100%;height:100%;opacity:0;cursor:pointer}
+.file-upload .upload-btn{display:inline-block;padding:8px 14px;background:#fff;color:#000;border:2px solid #000;border-radius:6px;font-size:13px}
+footer{margin-top:18px;color:var(--muted)}
+@media (max-width:640px){.controls{flex-direction:column;align-items:stretch}}

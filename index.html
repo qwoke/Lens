@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Lens</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="overlay">
+    <div class="msg" id="msg1">made by qwoke</div>
+    <div class="msg" id="msg2"><a href="https://github.com/qwoke/" target="_blank" rel="noopener">follow me on github</a></div>
+  </div>
+  <main id="app">
+    <header>
+      <h1>Lens</h1>
+    </header>
+    <section class="controls">
+      <label>
+        Text
+        <input id="inputText" type="text" value="The quick brown fox">
+      </label>
+      <label>
+        Font
+        <select id="fontSelect">
+          <option value="sans-serif" selected>sans-serif</option>
+          <option value="serif">serif</option>
+          <option value="monospace">monospace</option>
+          <option value="\'Courier New\', monospace">Courier New</option>
+          <option value="\'Times New Roman\', serif">Times New Roman</option>
+          <option value="Roboto" data-google="Roboto">Roboto</option>
+          <option value="Open Sans" data-google="Open Sans">Open Sans</option>
+          <option value="Lato" data-google="Lato">Lato</option>
+          <option value="Montserrat" data-google="Montserrat">Montserrat</option>
+          <option value="Poppins" data-google="Poppins">Poppins</option>
+          <option value="Raleway" data-google="Raleway">Raleway</option>
+          <option value="Source Sans Pro" data-google="Source Sans Pro">Source Sans Pro</option>
+          <option value="Nunito" data-google="Nunito">Nunito</option>
+          <option value="Inter" data-google="Inter">Inter</option>
+          <option value="Noto Sans" data-google="Noto Sans">Noto Sans</option>
+          <option value="Merriweather" data-google="Merriweather">Merriweather</option>
+          <option value="Playfair Display" data-google="Playfair Display">Playfair Display</option>
+          <option value="Oswald" data-google="Oswald">Oswald</option>
+          <option value="PT Sans" data-google="PT Sans">PT Sans</option>
+          <option value="PT Serif" data-google="PT Serif">PT Serif</option>
+          <option value="Quicksand" data-google="Quicksand">Quicksand</option>
+          <option value="Fira Sans" data-google="Fira Sans">Fira Sans</option>
+          <option value="Inconsolata" data-google="Inconsolata">Inconsolata</option>
+          <option value="Karla" data-google="Karla">Karla</option>
+          <option value="Josefin Sans" data-google="Josefin Sans">Josefin Sans</option>
+          <option value="Work Sans" data-google="Work Sans">Work Sans</option>
+          <option value="Ubuntu" data-google="Ubuntu">Ubuntu</option>
+          <option value="Rubik" data-google="Rubik">Rubik</option>
+          <option value="Alegreya" data-google="Alegreya">Alegreya</option>
+          <option value="Bebas Neue" data-google="Bebas Neue">Bebas Neue</option>
+          <option value="Abril Fatface" data-google="Abril Fatface">Abril Fatface</option>
+        </select>
+      </label>
+      <label class="file-upload">
+  <input id="fontUpload" type="file" accept=".ttf,.otf,.woff,.woff2" multiple>
+        <span class="upload-btn">upload</span>
+      </label>
+      <label>
+        Size
+        <input id="size" type="range" min="12" max="120" value="48">
+      </label>
+    </section>
+    <section id="preview" contenteditable="true" aria-label="preview">The quick brown fox</section>
+    <footer>
+      <a href="https://github.com/qwoke/" target="_blank" rel="noopener">github.com/qwoke</a>
+    </footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
